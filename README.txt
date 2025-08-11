@@ -1,0 +1,1 @@
+Roofing Measurer Full Final V3: client-only React app (OpenCV.js). Upload, mark scale, enter pitch, auto-detect, export.
